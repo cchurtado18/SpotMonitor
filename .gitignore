@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.claude/
+research/*.log
+# credenciales locales (si algún día rellenas Telegram, usa config.local.json)
+config.local.json
+.streamlit/secrets.toml

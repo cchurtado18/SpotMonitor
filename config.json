@@ -1,0 +1,32 @@
+{
+  "favoritos": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "SOLUSDT"
+  ],
+  "capital_usdt": 1000,
+  "riesgo_por_operacion_pct": 1.0,
+  "escaner_top_n": 60,
+  "escaner_volumen_min_usdt": 10000000,
+  "excluir": [
+    "NVDABUSDT",
+    "SOXSBUSDT",
+    "SOXLBUSDT",
+    "UUSDT",
+    "SPCXBUSDT",
+    "KORUBUSDT",
+    "XAUTUSDT",
+    "ANTBUSDT",
+    "RWUSDUSDT",
+    "PAXGUSDT"
+  ],
+  "telegram": {
+    "bot_token": "",
+    "chat_id": ""
+  },
+  "alertas": {
+    "distancia_zona_pct": 0.5,
+    "intervalo_seg": 300,
+    "estilo": "Swing (días/semanas)"
+  }
+}
